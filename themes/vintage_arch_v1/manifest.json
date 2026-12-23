@@ -2,15 +2,20 @@
   "id": "vintage_arch_v1",
   "name": "Vintage Arch",
   "version": "1.0.0",
-  "supportedPapers": ["fourBySix", "fiveBySeven"],
+  "supportedPapers": [
+    "fourBySix",
+    "fiveBySeven"
+  ],
   "photoSlots": [
     {
       "id": "slot_1",
       "x": 0.12,
       "y": 0.15,
       "w": 0.76,
-      "h": 0.60,
-      "shape": { "type": "arch" }
+      "h": 0.6,
+      "shape": {
+        "type": "arch"
+      }
     }
   ],
   "textFields": [
@@ -18,9 +23,9 @@
       "id": "title",
       "label": "Event Title",
       "defaultValue": "MARAI MEMORIES",
-      "x": 0.10,
+      "x": 0.1,
       "y": 0.82,
-      "w": 0.80,
+      "w": 0.8,
       "h": 0.06,
       "fontFamily": "Cinzel-Regular",
       "fontSize": 0.04,
