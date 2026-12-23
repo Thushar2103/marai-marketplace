@@ -1,0 +1,58 @@
+{
+  "themes": [
+    {
+      "id": "vintage_arch_v1",
+      "name": "Vintage Arch",
+      "category": "Wedding & Events",
+      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/vintage_arch_v1/manifest.json"
+    }
+  ],
+  "fonts": [
+    {
+      "id": "cinzel_regular",
+      "name": "Cinzel",
+      "fontFamily": "Cinzel-Regular",
+      "category": "Classic Serif",
+      "fileName": "Cinzel-Regular.ttf",
+      "fileUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/fonts/Cinzel-Regular.ttf"
+    }
+  ],
+  "filters": [
+    {
+      "id": "kodak_gold_200",
+      "name": "Kodak Gold 200",
+      "category": "Vintage Film",
+      "matrix": [
+        1.12, 0.04, -0.02, 0, 8,
+        0.02, 1.05, 0.00, 0, 4,
+        -0.04, 0.02, 0.90, 0, -6,
+        0, 0, 0, 1, 0
+      ],
+      "vignette": 0.2
+    },
+    {
+      "id": "fuji_velvia",
+      "name": "Fuji Velvia",
+      "category": "Vivid",
+      "matrix": [
+        1.22, -0.08, -0.04, 0, -4,
+        -0.05, 1.18, -0.03, 0, -4,
+        -0.02, -0.05, 1.20, 0, -4,
+        0, 0, 0, 1, 0
+      ],
+      "vignette": 0.0
+    },
+    {
+      "id": "noir_cinema",
+      "name": "Noir Cinema",
+      "category": "B&W",
+      "matrix": [
+        0.38, 0.50, 0.12, 0, -10,
+        0.38, 0.50, 0.12, 0, -10,
+        0.38, 0.50, 0.12, 0, -10,
+        0, 0, 0, 1, 0
+      ],
+      "vignette": 0.15
+    }
+  ]
+}
