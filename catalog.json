@@ -59,6 +59,16 @@
       "name": "Monochrome Gallery",
       "category": "Fine Art",
       "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/monochrome_gallery_v1/manifest.json"
+    },
+    {
+      "id": "organic_cloud_mask_v1",
+      "name": "Organic Cloud Mask",
+      "category": "Organic Mask",
+      "supportedPapers": [
+        "fourBySix",
+        "fiveBySeven"
+      ],
+      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/organic_cloud_mask_v1/manifest.json"
     }
   ],
   "fonts": [
