@@ -1,0 +1,26 @@
+{
+  "id": "wedding_v1",
+  "name": "Wedding Card",
+  "version": "1.0.0",
+  "supportedPapers": [
+    "fourBySix"
+  ],
+  "slotBehindOverlay": true,
+  "overlayAsset": "overlay.png",
+  "photoSlots": [
+    {
+      "id": "slot_1",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.87,
+      "rotationDeg": 0,
+      "borderWidth": 0,
+      "borderColor": "#ffffff",
+      "shape": {
+        "type": "rect"
+      }
+    }
+  ],
+  "textFields": []
+}
