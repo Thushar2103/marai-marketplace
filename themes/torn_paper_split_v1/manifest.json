@@ -1,0 +1,28 @@
+{
+  "id": "torn_paper_split_v1",
+  "name": "Torn Paper Split",
+  "version": "1.0.0",
+  "supportedPapers": [
+    "fourBySix"
+  ],
+  "photoSlots": [
+    {
+      "id": "slot_2",
+      "x": 0.05,
+      "y": 0.45,
+      "w": 0.9,
+      "h": 0.5,
+      "shape": {
+        "type": "rect"
+      }
+    },
+    {
+      "id": "slot_1",
+      "x": 0.05,
+      "y": 0.05,
+      "w": 0.9,
+      "h": 0.48,
+      "maskAsset": "masks/slot_1_mask.png"
+    }
+  ]
+}
