@@ -79,6 +79,38 @@
       "category": "Classic Serif",
       "fileName": "Cinzel-Regular.ttf",
       "fileUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/fonts/Cinzel-Regular.ttf"
+    },
+    {
+      "id": "bebas_neue",
+      "name": "Bebas Neue",
+      "fontFamily": "BebasNeue-Regular",
+      "category": "Display Sans",
+      "fileName": "BebasNeue-Regular.ttf",
+      "fileUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/fonts/BebasNeue-Regular.ttf"
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "fontFamily": "Blueberry",
+      "category": "Playful Script",
+      "fileName": "Blueberry.ttf",
+      "fileUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/fonts/Blueberry.ttf"
+    },
+    {
+      "id": "dancing_script",
+      "name": "Dancing Script",
+      "fontFamily": "DancingScript-Regular",
+      "category": "Handwritten Script",
+      "fileName": "DancingScript-Regular.ttf",
+      "fileUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/fonts/DancingScript-Regular.ttf"
+    },
+    {
+      "id": "gfs_didot",
+      "name": "GFS Didot",
+      "fontFamily": "GFSDidot-Regular",
+      "category": "Editorial Serif",
+      "fileName": "GFSDidot-Regular.ttf",
+      "fileUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/fonts/GFSDidot-Regular.ttf"
     }
   ],
   "filters": [
