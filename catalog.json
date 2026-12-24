@@ -13,12 +13,6 @@
       "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/classic_oval_v1/manifest.json"
     },
     {
-      "id": "editorial_slanted_v1",
-      "name": "Editorial Slanted",
-      "category": "Fashion & Editorial",
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/editorial_slanted_v1/manifest.json"
-    },
-    {
       "id": "cloud_dream_v1",
       "name": "Cloud Dream",
       "category": "Kids & Party",
