@@ -1,79 +1,6 @@
 {
   "themes": [
     {
-      "id": "vintage_arch_v1",
-      "name": "Vintage Arch",
-      "category": "Wedding & Events",
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/vintage_arch_v1/manifest.json"
-    },
-    {
-      "id": "classic_oval_v1",
-      "name": "Classic Oval",
-      "category": "Portrait Studio",
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/classic_oval_v1/manifest.json"
-    },
-    {
-      "id": "cloud_dream_v1",
-      "name": "Cloud Dream",
-      "category": "Kids & Party",
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/cloud_dream_v1/manifest.json"
-    },
-    {
-      "id": "minimal_pill_v1",
-      "name": "Minimal Pill",
-      "category": "Modern Clean",
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/minimal_pill_v1/manifest.json"
-    },
-    {
-      "id": "botanical_frame_v1",
-      "name": "Botanical Frame",
-      "category": "Garden & Outdoor",
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/botanical_frame_v1/manifest.json"
-    },
-    {
-      "id": "retro_polaroid_v1",
-      "name": "Retro Polaroid",
-      "category": "Vintage Film",
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/retro_polaroid_v1/manifest.json"
-    },
-    {
-      "id": "art_deco_gold_v1",
-      "name": "Art Deco Gold",
-      "category": "Luxury & Gala",
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/art_deco_gold_v1/manifest.json"
-    },
-    {
-      "id": "sunset_horizon_v1",
-      "name": "Sunset Horizon",
-      "category": "Travel & Summer",
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/sunset_horizon_v1/manifest.json"
-    },
-    {
-      "id": "monochrome_gallery_v1",
-      "name": "Monochrome Gallery",
-      "category": "Fine Art",
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/monochrome_gallery_v1/manifest.json"
-    },
-    {
-      "id": "organic_cloud_mask_v1",
-      "name": "Organic Cloud Mask",
-      "category": "Organic Mask",
-      "supportedPapers": [
-        "fourBySix",
-        "fiveBySeven"
-      ],
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/organic_cloud_mask_v1/manifest.json"
-    },
-    {
-      "id": "torn_paper_split_v1",
-      "name": "Torn Paper Split",
-      "category": "Organic Mask",
-      "supportedPapers": [
-        "fourBySix"
-      ],
-      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/torn_paper_split_v1/manifest.json"
-    },
-    {
       "id": "fun_frame_v1",
       "name": "Fun Frame",
       "category": "Kids & Party",
@@ -83,14 +10,14 @@
       "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/fun_frame_v1/manifest.json"
     },
     {
-  "id": "wedding_v1",
-  "name": "Wedding Card",
-  "category": "Wedding & Events",
-  "supportedPapers": [
-    "fourBySix"
-  ],
-  "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/wedding_v1/manifest.json"
-}
+      "id": "wedding_v1",
+      "name": "Wedding Card",
+      "category": "Wedding & Events",
+      "supportedPapers": [
+        "fourBySix"
+      ],
+      "manifestUrl": "https://raw.githubusercontent.com/Thushar2103/marai-marketplace/main/themes/wedding_v1/manifest.json"
+    }
   ],
   "fonts": [
     {
